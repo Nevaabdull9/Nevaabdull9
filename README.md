@@ -1,28 +1,16 @@
-# Hi, I'm Sadeq 👋
+### Sadeq Abdullahi
 
-I'm a software engineer in Denver building iOS apps and cloud infrastructure. I graduated with a B.S. in Computer Science from MSU Denver in December 2025.
+Software engineer in Denver. I finished my CS degree at MSU Denver in Dec 2025 and right now I'm building an iOS app in Swift/SwiftUI for an early-stage startup.
 
-- 📱 **Now:** building a native iOS fashion-discovery app in Swift and SwiftUI on Supabase at an early-stage startup
-- ☁️ **Before:** automated AWS infrastructure with Terraform for a booking web app serving 3,000+ users at ABC Shuttle
-- 🤝 **Leadership:** Vice President of my NSBE chapter, where I raised $15,000+ to send members to conferences
+Before that I spent about two years at ABC Shuttle working on their booking site and the AWS setup behind it (Terraform, Node, MongoDB).
 
-## Featured projects
+Some things I've built:
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [**HeartGuard**](https://github.com/Nevaabdull9/HeartGuard) | Predicts heart-attack risk for doctors. The full AWS stack is provisioned in Terraform. | Python, Flask, scikit-learn, SageMaker, RDS, ECS Fargate, Terraform |
-| [**NBA Player Predictor**](https://github.com/Nevaabdull9/NBA_Predictor) | Predicts next-game points, rebounds, and assists, with R² of 0.84–0.91. | Python, Flask, pandas, scikit-learn |
-| [**Coolest Movie Review**](https://github.com/Nevaabdull9/CoolestMovieReview) | A full-stack movie and TV review app built by a 5-person Scrum team. | Flask, PostgreSQL, SQLAlchemy, Docker |
-| [**TDEE Calculator**](https://github.com/Nevaabdull9/TDEE-Calculator) | Calculates daily calorie needs and tracks a week of meals. | C++ |
+- [HeartGuard](https://github.com/Nevaabdull9/HeartGuard) - heart attack risk predictor for doctors. Flask + logistic regression, deployed on AWS with Terraform
+- [NBA Player Predictor](https://github.com/Nevaabdull9/NBA_Predictor) - predicts next-game points, rebounds and assists for the league's top 150 scorers
+- [CoolestMovieReview](https://github.com/Nevaabdull9/CoolestMovieReview) - movie/TV review site I built with 4 classmates (Flask, Postgres, Docker)
+- [TDEE Calculator](https://github.com/Nevaabdull9/TDEE-Calculator) - small C++ calorie tracker
 
-## Tech
+Mostly writing Swift, Python, JavaScript and SQL these days.
 
-**Languages:** Python · Swift · JavaScript · SQL · Java · C++  
-**iOS:** SwiftUI · MVVM  
-**Backend:** Node.js · Flask · SQLAlchemy · REST APIs  
-**Cloud & DevOps:** AWS (ECS Fargate, ECR, RDS, S3, SageMaker) · Terraform · Docker · Supabase  
-**Data:** PostgreSQL · MongoDB · pandas · scikit-learn
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/sadeq-abdullahi) · [sadeqabdullahi24@gmail.com](mailto:sadeqabdullahi24@gmail.com)
+You can reach me on [LinkedIn](https://www.linkedin.com/in/sadeq-abdullahi) or at sadeqabdullahi24@gmail.com
